@@ -147,6 +147,8 @@ séparée à faire tourner.
 
 ## Déploiement
 
-Pas encore déployé. Fogbound tournait sur Railway avec un volume persistant
-monté sur `/data` (`DATA_DIR=/data`) — même approche prévue ici une fois ce
-premier jalon terminé.
+Hébergé entièrement en local (PC Windows), sans aucun compte cloud ni
+carte bancaire enregistrée nulle part — voir `local-deploy/README.md`
+pour le pourquoi et la mise en place complète (émulateur Firebase comme
+base de données permanente, accès à distance via ZeroTier, démarrage
+automatique, sauvegardes périodiques).
